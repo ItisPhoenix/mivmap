@@ -8,7 +8,6 @@
 
 Repository: [`ItisPhoenix/mivmap`](https://github.com/ItisPhoenix/mivmap).
 
-Suggested GitHub topics: `youtube` · `mindmap` · `mind-map` · `chrome-extension` · `brave-browser` · `ai-learning` · `study-tools` · `llm` · `openai` · `fastapi` · `transcript` · `education` · `local-first` · `self-hosted` · `python` · `javascript` · `svg`
 
 ---
 
@@ -39,14 +38,15 @@ Suggested GitHub topics: `youtube` · `mindmap` · `mind-map` · `chrome-extensi
 ### 1. Backend (Python 3.10+)
 
 ```bash
-cd Mivmap/backend
+git clone https://github.com/ItisPhoenix/mivmap.git
+cd mivmap/backend
 python -m venv .venv
 # Windows: .venv\Scripts\activate      macOS/Linux: source .venv/bin/activate
 pip install -r requirements.txt
 python -m app.main                       # http://127.0.0.1:8765
 ```
 
-Create a private `.env` at the **project root** (`Mivmap/.env`) by copying [`.env.example`](.env.example). The base map works with no keys at all. For AI-polished labels and Deep Mode lessons, set any OpenAI-compatible provider:
+Create a private `.env` at the **project root** (`mivmap/.env`) by copying [`.env.example`](.env.example). The base map works with no keys at all. For AI-polished labels and Deep Mode lessons, set any OpenAI-compatible provider:
 
 ```env
 LLM_API_KEY=your_key_here
@@ -106,7 +106,13 @@ python -m app.cli "https://www.youtube.com/watch?v=<ID>" --mode deep --title "Le
 
 ## Screenshots
 
-The images in [`docs/screenshots/`](docs/screenshots) were captured from the rebranded Mivmap viewer: `blackboard-sketchbook.png`, `chalk-radial.png`, `doodle-theme.png`, `sketch-theme.png`, `inspector.png` (a real Deep Mode lesson) and `study-mode.png`. To regenerate them after a UI change:
+| Blackboard theme | Chalk radial layout |
+|---|---|
+| ![Mind map in the blackboard sketchbook theme](docs/screenshots/blackboard-sketchbook.png) | ![Mind map in the chalk radial layout](docs/screenshots/chalk-radial.png) |
+| **Deep Mode lesson in the inspector** | **Study mode** |
+| ![Node inspector showing a Deep Mode lesson](docs/screenshots/inspector.png) | ![Study mode with flashcards](docs/screenshots/study-mode.png) |
+
+More themes are in [`docs/screenshots/`](docs/screenshots). To regenerate them after a UI change:
 
 1. Load a map in the viewer (☰ → Library → Import, or drag a JSON file onto the canvas).
 2. Pick a theme/layout from the ☰ menu; open the Content map or the node inspector as needed.
